@@ -1,0 +1,13 @@
+#virtual enviornment
+venv/
+.venv/
+# Enviornment Variable and API Keys
+.env 
+
+# Python generated files
+__pycache__
+*.pyc 
+
+#Operating system files 
+.DS_store
+Thumb.db
